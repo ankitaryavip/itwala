@@ -17,15 +17,17 @@ export const Footer = () => {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
-                <span className="text-black font-bold text-xl">D</span>
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_digital-creative-2/artifacts/rlhf1bce_it%20wala.png" 
+                alt="IT Services Wala" 
+                className="h-10 w-auto"
+              />
               <span className="font-bold text-xl" style={{ fontFamily: 'Crimson Text, serif' }}>
-                DigiDev Agency
+                IT Services Wala
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Your partner in digital transformation. We create powerful digital experiences that drive growth and success.
+              Your trusted partner in IT services and digital transformation. We deliver excellence in every project.
             </p>
             <div className="flex space-x-4 pt-2">
               <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
@@ -99,7 +101,7 @@ export const Footer = () => {
             </h3>
             <ul className="space-y-3">
               <li className="text-gray-400 text-sm">Digital Marketing</li>
-              <li className="text-gray-400 text-sm">SEO & Content</li>
+              <li className="text-gray-400 text-sm">Social Media Management</li>
               <li className="text-gray-400 text-sm">Website Development</li>
               <li className="text-gray-400 text-sm">Software Development</li>
               <li className="text-gray-400 text-sm">Mobile Apps</li>
@@ -114,7 +116,7 @@ export const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-3 text-gray-400 text-sm">
                 <Mail size={18} className="mt-0.5 flex-shrink-0" />
-                <span>contact@digidevagency.com</span>
+                <span>contact@itserviceswala.com</span>
               </li>
               <li className="flex items-start space-x-3 text-gray-400 text-sm">
                 <Phone size={18} className="mt-0.5 flex-shrink-0" />
@@ -131,7 +133,7 @@ export const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
           <p className="text-gray-400 text-sm">
-            © {new Date().getFullYear()} DigiDev Agency. All rights reserved.
+            © {new Date().getFullYear()} IT Services Wala. All rights reserved.
           </p>
           <div className="flex space-x-6 text-sm">
             <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">

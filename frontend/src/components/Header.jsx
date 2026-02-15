@@ -34,12 +34,14 @@ export const Header = () => {
         <div className="flex justify-between items-center h-16 lg:h-20">
           {/* Logo */}
           <div className="flex items-center">
-            <Link to="/" className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-black rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">D</span>
-              </div>
-              <span className="font-bold text-xl text-black hidden sm:block" style={{ fontFamily: 'Crimson Text, serif' }}>
-                DigiDev Agency
+            <Link to="/" className="flex items-center space-x-3">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_digital-creative-2/artifacts/rlhf1bce_it%20wala.png" 
+                alt="IT Services Wala" 
+                className="h-12 w-auto"
+              />
+              <span className="font-bold text-xl text-gray-900 hidden sm:block" style={{ fontFamily: 'Crimson Text, serif' }}>
+                IT Services Wala
               </span>
             </Link>
           </div>
@@ -88,7 +90,7 @@ export const Header = () => {
           <div className="hidden lg:block">
             <Button
               onClick={() => scrollToSection('contact')}
-              className="bg-black text-white hover:bg-gray-800 transition-all duration-200 px-6 py-2 rounded-md font-semibold"
+              className="bg-blue-600 text-white hover:bg-blue-700 transition-all duration-200 px-6 py-2 rounded-md font-semibold"
             >
               Get Started
             </Button>
@@ -145,7 +147,7 @@ export const Header = () => {
               </button>
               <Button
                 onClick={() => scrollToSection('contact')}
-                className="bg-black text-white hover:bg-gray-800 mt-4"
+                className="bg-blue-600 text-white hover:bg-blue-700 mt-4"
               >
                 Get Started
               </Button>

@@ -18,6 +18,14 @@ export const services = [
     features: ["Social Strategy", "Content Creation", "Community Management", "Analytics"]
   },
   {
+    id: 9,
+    category: "Digital Marketing",
+    title: "Social Media Management",
+    description: "Complete social media management including content planning, posting, engagement, and performance tracking.",
+    icon: "Users",
+    features: ["Daily Posting", "Engagement Monitoring", "Influencer Outreach", "Monthly Reports"]
+  },
+  {
     id: 3,
     category: "Digital Marketing",
     title: "PPC & Paid Advertising",
