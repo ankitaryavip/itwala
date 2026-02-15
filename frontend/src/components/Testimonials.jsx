@@ -10,8 +10,8 @@ export const Testimonials = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 lg:mb-16">
-          <Badge className="mb-4 bg-black text-white px-4 py-1.5 text-sm">Client Love</Badge>
-          <h2 className="text-4xl lg:text-5xl font-bold text-black mb-6" style={{ fontFamily: 'Crimson Text, serif' }}>
+          <Badge className="mb-4 bg-blue-600 text-white px-4 py-1.5 text-sm">Client Love</Badge>
+          <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6" style={{ fontFamily: 'Crimson Text, serif' }}>
             What Our Clients Say
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
@@ -24,16 +24,15 @@ export const Testimonials = () => {
           {testimonials.map((testimonial) => (
             <Card 
               key={testimonial.id}
-              className="relative border-2 border-gray-200 hover:border-black transition-all duration-300 hover:shadow-xl overflow-hidden"
-              style={{ background: '#e6e67c' }}
+              className="relative border-2 border-gray-200 hover:border-blue-600 transition-all duration-300 hover:shadow-xl overflow-hidden bg-white"
             >
               <CardContent className="p-8 space-y-6">
                 {/* Quote Icon */}
                 <div className="flex justify-between items-start">
-                  <Quote className="text-black/20" size={48} />
+                  <Quote className="text-blue-600/20" size={48} />
                   <div className="flex space-x-1">
                     {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} size={18} className="fill-black text-black" />
+                      <Star key={i} size={18} className="fill-blue-600 text-blue-600" />
                     ))}
                   </div>
                 </div>
@@ -48,10 +47,10 @@ export const Testimonials = () => {
                   <img
                     src={testimonial.avatar}
                     alt={testimonial.name}
-                    className="w-14 h-14 rounded-full object-cover border-2 border-black"
+                    className="w-14 h-14 rounded-full object-cover border-2 border-blue-600"
                   />
                   <div>
-                    <p className="font-semibold text-black text-lg">{testimonial.name}</p>
+                    <p className="font-semibold text-gray-900 text-lg">{testimonial.name}</p>
                     <p className="text-sm text-gray-700">{testimonial.role}</p>
                     <p className="text-sm text-gray-600">{testimonial.company}</p>
                   </div>
@@ -62,31 +61,31 @@ export const Testimonials = () => {
         </div>
 
         {/* Stats Section */}
-        <div className="mt-16 bg-gray-50 rounded-2xl p-8 lg:p-12">
+        <div className="mt-16 bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl p-8 lg:p-12 border-2 border-blue-200">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-4xl lg:text-5xl font-bold text-black mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
+              <div className="text-4xl lg:text-5xl font-bold text-blue-600 mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
                 98%
               </div>
-              <p className="text-gray-600 font-medium">Client Satisfaction</p>
+              <p className="text-gray-700 font-medium">Client Satisfaction</p>
             </div>
             <div>
-              <div className="text-4xl lg:text-5xl font-bold text-black mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
+              <div className="text-4xl lg:text-5xl font-bold text-blue-600 mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
                 4.9/5
               </div>
-              <p className="text-gray-600 font-medium">Average Rating</p>
+              <p className="text-gray-700 font-medium">Average Rating</p>
             </div>
             <div>
-              <div className="text-4xl lg:text-5xl font-bold text-black mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
+              <div className="text-4xl lg:text-5xl font-bold text-blue-600 mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
                 200+
               </div>
-              <p className="text-gray-600 font-medium">Happy Clients</p>
+              <p className="text-gray-700 font-medium">Happy Clients</p>
             </div>
             <div>
-              <div className="text-4xl lg:text-5xl font-bold text-black mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
+              <div className="text-4xl lg:text-5xl font-bold text-blue-600 mb-2" style={{ fontFamily: 'Crimson Text, serif' }}>
                 95%
               </div>
-              <p className="text-gray-600 font-medium">Repeat Business</p>
+              <p className="text-gray-700 font-medium">Repeat Business</p>
             </div>
           </div>
         </div>
