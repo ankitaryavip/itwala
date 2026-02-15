@@ -14,27 +14,27 @@ export const About = () => {
   };
 
   const values = [
-    {
-      icon: Target,
-      title: "Results-Driven",
-      description: "We focus on delivering measurable outcomes that drive real business growth."
-    },
-    {
-      icon: Users,
-      title: "Client-Centric",
-      description: "Your success is our priority. We work as an extension of your team."
-    },
-    {
-      icon: Zap,
-      title: "Innovation First",
-      description: "We leverage cutting-edge technologies and strategies to keep you ahead."
-    },
-    {
-      icon: Award,
-      title: "Excellence",
-      description: "We maintain the highest standards in everything we deliver."
-    }
-  ];
+  {
+    icon: Target,
+    title: "Results-Driven",
+    description: "We focus on delivering measurable outcomes that drive real business growth."
+  },
+  {
+    icon: Users,
+    title: "Client-Centric",
+    description: "Your success is our priority. We work as an extension of your team."
+  },
+  {
+    icon: Zap,
+    title: "Innovation First",
+    description: "We leverage cutting-edge technologies and strategies to keep you ahead."
+  },
+  {
+    icon: Award,
+    title: "Excellence",
+    description: "We maintain the highest standards in everything we deliver."
+  }];
+
 
   return (
     <section id="about" className="py-16 lg:py-24 bg-gray-50">
@@ -53,11 +53,11 @@ export const About = () => {
         {/* Story Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-6">
-            <h3 className="text-3xl font-bold text-gray-900" style={{ fontFamily: 'Crimson Text, serif' }}>
-              15+ Years of Digital Excellence
+            <h3 className="text-3xl font-bold text-gray-900" style={{ fontFamily: 'Crimson Text, serif' }}>7+ Years of Digital Excellence
+
             </h3>
-            <p className="text-gray-700 leading-relaxed text-lg">
-              Founded in 2009, IT Services Wala has grown from a small IT services startup to a full-service digital agency serving clients worldwide. Our journey has been driven by one simple mission: help businesses succeed in the digital age.
+            <p className="text-gray-700 leading-relaxed text-lg">Founded in 2017, IT Services Wala has grown from a small IT services startup to a full-service digital agency serving clients worldwide. Our journey has been driven by one simple mission: help businesses succeed in the digital age.
+
             </p>
             <p className="text-gray-700 leading-relaxed text-lg">
               Today, we combine strategic marketing expertise with cutting-edge development capabilities to deliver comprehensive digital solutions that drive real results.
@@ -81,8 +81,8 @@ export const About = () => {
             <img
               src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
               alt="Team working"
-              className="rounded-2xl shadow-xl w-full"
-            />
+              className="rounded-2xl shadow-xl w-full" />
+
           </div>
         </div>
 
@@ -95,10 +95,10 @@ export const About = () => {
             {values.map((value, index) => {
               const IconComponent = value.icon;
               return (
-                <Card 
+                <Card
                   key={index}
-                  className="border-2 border-gray-200 hover:border-blue-600 transition-all duration-300 hover:shadow-lg bg-white"
-                >
+                  className="border-2 border-gray-200 hover:border-blue-600 transition-all duration-300 hover:shadow-lg bg-white">
+
                   <CardContent className="p-6 text-center space-y-4">
                     <div className="w-14 h-14 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
                       <IconComponent className="text-white" size={28} />
@@ -110,8 +110,8 @@ export const About = () => {
                       {value.description}
                     </p>
                   </CardContent>
-                </Card>
-              );
+                </Card>);
+
             })}
           </div>
         </div>
@@ -122,17 +122,17 @@ export const About = () => {
             Meet Our Leadership Team
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {team.map((member) => (
-              <Card 
-                key={member.id}
-                className="group border-2 border-gray-200 hover:border-blue-600 transition-all duration-300 hover:shadow-xl overflow-hidden bg-white"
-              >
+            {team.map((member) =>
+            <Card
+              key={member.id}
+              className="group border-2 border-gray-200 hover:border-blue-600 transition-all duration-300 hover:shadow-xl overflow-hidden bg-white">
+
                 <div className="relative overflow-hidden">
                   <img
-                    src={member.avatar}
-                    alt={member.name}
-                    className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
+                  src={member.avatar}
+                  alt={member.name}
+                  className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500" />
+
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-all duration-300"></div>
                 </div>
                 <CardContent className="p-6 text-center space-y-2 bg-white">
@@ -143,7 +143,7 @@ export const About = () => {
                   <p className="text-sm text-gray-600 leading-relaxed">{member.bio}</p>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
 
@@ -157,13 +157,13 @@ export const About = () => {
           </p>
           <Button
             onClick={scrollToContact}
-            className="bg-blue-600 text-white hover:bg-blue-700 px-8 py-6 text-lg font-semibold rounded-lg transition-all duration-200 hover:transform hover:-translate-y-0.5"
-          >
+            className="bg-blue-600 text-white hover:bg-blue-700 px-8 py-6 text-lg font-semibold rounded-lg transition-all duration-200 hover:transform hover:-translate-y-0.5">
+
             Start Your Project
             <ArrowRight className="ml-2" size={20} />
           </Button>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
