@@ -9,8 +9,8 @@ import {
   Accordion,
   AccordionContent,
   AccordionItem,
-  AccordionTrigger,
-} from './ui/accordion';
+  AccordionTrigger } from
+'./ui/accordion';
 import { Mail, Phone, MapPin, Send, CheckCircle2 } from 'lucide-react';
 import { faqs } from '../mock';
 import { toast } from 'sonner';
@@ -35,7 +35,7 @@ export const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
+
     // Simulate form submission
     setTimeout(() => {
       setIsSubmitting(false);
@@ -51,15 +51,15 @@ export const Contact = () => {
   };
 
   const services = [
-    'Digital Marketing',
-    'SEO & Content Marketing',
-    'Social Media Management',
-    'Website Development',
-    'E-commerce Solutions',
-    'Software Development',
-    'Mobile App Development',
-    'Other'
-  ];
+  'Digital Marketing',
+  'SEO & Content Marketing',
+  'Social Media Management',
+  'Website Development',
+  'E-commerce Solutions',
+  'Software Development',
+  'Mobile App Development',
+  'Other'];
+
 
   return (
     <section id="contact" className="py-16 lg:py-24 bg-white">
@@ -94,8 +94,8 @@ export const Contact = () => {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors"
-                      />
+                        className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors" />
+
                     </div>
                     <div className="space-y-2">
                       <Label htmlFor="email" className="text-gray-900 font-semibold">
@@ -109,8 +109,8 @@ export const Contact = () => {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors"
-                      />
+                        className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors" />
+
                     </div>
                   </div>
 
@@ -126,8 +126,8 @@ export const Contact = () => {
                         placeholder="+1 (555) 123-4567"
                         value={formData.phone}
                         onChange={handleChange}
-                        className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors"
-                      />
+                        className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors" />
+
                     </div>
                     <div className="space-y-2">
                       <Label htmlFor="service" className="text-gray-900 font-semibold">
@@ -139,14 +139,14 @@ export const Contact = () => {
                         value={formData.service}
                         onChange={handleChange}
                         required
-                        className="w-full h-10 px-3 py-2 bg-white border-2 border-gray-300 rounded-md focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-colors"
-                      >
+                        className="w-full h-10 px-3 py-2 bg-white border-2 border-gray-300 rounded-md focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-colors">
+
                         <option value="">Select a service</option>
-                        {services.map((service) => (
-                          <option key={service} value={service}>
+                        {services.map((service) =>
+                        <option key={service} value={service}>
                             {service}
                           </option>
-                        ))}
+                        )}
                       </select>
                     </div>
                   </div>
@@ -163,23 +163,23 @@ export const Contact = () => {
                       onChange={handleChange}
                       required
                       rows={6}
-                      className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors resize-none"
-                    />
+                      className="bg-white border-2 border-gray-300 focus:border-blue-600 transition-colors resize-none" />
+
                   </div>
 
                   <Button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-blue-600 text-white hover:bg-blue-700 py-6 text-lg font-semibold rounded-lg transition-all duration-200 disabled:opacity-50"
-                  >
-                    {isSubmitting ? (
-                      <>Sending...</>
-                    ) : (
-                      <>
+                    className="w-full bg-blue-600 text-white hover:bg-blue-700 py-6 text-lg font-semibold rounded-lg transition-all duration-200 disabled:opacity-50">
+
+                    {isSubmitting ?
+                    <>Sending...</> :
+
+                    <>
                         Send Message
                         <Send className="ml-2" size={20} />
                       </>
-                    )}
+                    }
                   </Button>
                 </form>
               </CardContent>
@@ -212,7 +212,7 @@ export const Contact = () => {
                     </div>
                     <div>
                       <p className="font-semibold text-gray-900 text-sm mb-1">Phone</p>
-                      <p className="text-gray-600 text-sm">+1 (555) 123-4567</p>
+                      <p className="text-gray-600 text-sm">+91 6200-664741</p>
                     </div>
                   </div>
 
@@ -229,7 +229,7 @@ export const Contact = () => {
 
                 <div className="pt-4 border-t border-gray-200">
                   <p className="text-sm text-gray-600 mb-2 font-semibold">Business Hours:</p>
-                  <p className="text-sm text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM PST</p>
+                  <p className="text-sm text-gray-600">Monday - Friday: 10:00 AM - 6:00 PM IST</p>
                   <p className="text-sm text-gray-600">Saturday - Sunday: Closed</p>
                 </div>
               </CardContent>
@@ -267,12 +267,12 @@ export const Contact = () => {
           </h3>
           <div className="max-w-3xl mx-auto">
             <Accordion type="single" collapsible className="space-y-4">
-              {faqs.map((faq) => (
-                <AccordionItem 
-                  key={faq.id} 
-                  value={`item-${faq.id}`}
-                  className="border-2 border-gray-200 rounded-lg px-6 bg-white hover:border-blue-600 transition-all duration-200"
-                >
+              {faqs.map((faq) =>
+              <AccordionItem
+                key={faq.id}
+                value={`item-${faq.id}`}
+                className="border-2 border-gray-200 rounded-lg px-6 bg-white hover:border-blue-600 transition-all duration-200">
+
                   <AccordionTrigger className="text-left font-semibold text-gray-900 hover:no-underline">
                     {faq.question}
                   </AccordionTrigger>
@@ -280,11 +280,11 @@ export const Contact = () => {
                     {faq.answer}
                   </AccordionContent>
                 </AccordionItem>
-              ))}
+              )}
             </Accordion>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
