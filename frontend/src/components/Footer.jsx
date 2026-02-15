@@ -17,11 +17,11 @@ export const Footer = () => {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_digital-creative-2/artifacts/rlhf1bce_it%20wala.png" 
-                alt="IT Services Wala" 
-                className="h-10 w-auto"
-              />
+              <img
+                src="https://customer-assets.emergentagent.com/job_digital-creative-2/artifacts/rlhf1bce_it%20wala.png"
+                alt="IT Services Wala"
+                className="h-10 w-auto" />
+
               <span className="font-bold text-xl" style={{ fontFamily: 'Crimson Text, serif' }}>
                 IT Services Wala
               </span>
@@ -54,40 +54,40 @@ export const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('home')}
-                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm"
-                >
+                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
+
                   Home
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('services')}
-                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm"
-                >
+                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
+
                   Services
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('portfolio')}
-                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm"
-                >
+                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
+
                   Portfolio
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('about')}
-                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm"
-                >
+                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
+
                   About Us
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('contact')}
-                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm"
-                >
+                  className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
+
                   Contact
                 </button>
               </li>
@@ -120,7 +120,7 @@ export const Footer = () => {
               </li>
               <li className="flex items-start space-x-3 text-gray-400 text-sm">
                 <Phone size={18} className="mt-0.5 flex-shrink-0" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 6200-664741</span>
               </li>
               <li className="flex items-start space-x-3 text-gray-400 text-sm">
                 <MapPin size={18} className="mt-0.5 flex-shrink-0" />
@@ -148,6 +148,6 @@ export const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
+
 };
